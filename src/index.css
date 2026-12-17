@@ -1,0 +1,184 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant warm (&:where(.warm, .warm *));
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+    --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-body);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  body {
+    @apply bg-slate-50 text-slate-900 dark:bg-[#070B16] dark:text-slate-100 antialiased selection:bg-blue-600 selection:text-white;
+  }
+}
+
+/* ── Warm Paper Reading Theme (eye-comfort sepia palette) ────────────────── */
+html.warm body {
+  background-color: #F6F0E4;
+  color: #241B12;
+}
+
+html.warm .bg-slate-50 {
+  background-color: #F4EDE0;
+}
+
+html.warm .bg-white {
+  background-color: #FCF8F0;
+}
+
+html.warm .bg-white\/90 {
+  background-color: rgba(252, 248, 240, 0.94);
+}
+
+html.warm .bg-slate-100 {
+  background-color: #ECE3D2;
+}
+
+html.warm .border-slate-200 {
+  border-color: #E0D5C1;
+}
+
+html.warm .border-slate-100 {
+  border-color: #EAE1D0;
+}
+
+html.warm .border-slate-300 {
+  border-color: #CFC1AA;
+}
+
+html.warm .text-slate-950,
+html.warm .text-slate-900 {
+  color: #231A10;
+}
+
+html.warm .text-slate-800,
+html.warm .text-slate-700 {
+  color: #3D3124;
+}
+
+html.warm .text-slate-600,
+html.warm .text-slate-500 {
+  color: #5C4E3F;
+}
+
+html.warm .aica-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(161, 98, 7, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(161, 98, 7, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.katex {
+  font-size: 1.08em;
+  color: inherit;
+  text-rendering: auto;
+}
+
+.katex-display {
+  margin: 0.25rem 0;
+  padding: 0.25rem 0.125rem;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+}
+
+.katex-display > .katex {
+  font-size: 1.14em;
+  white-space: nowrap;
+}
+
+/* Subtle architectural learning grid */
+.aica-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(37, 99, 235, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(37, 99, 235, 0.06) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.dark .aica-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(59, 130, 246, 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(59, 130, 246, 0.07) 1px, transparent 1px);
+}
+
+/* 3D card perspective hover (compositor-only transforms) */
+.aica-card-3d {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms ease;
+}
+
+@media (hover: hover) {
+  .aica-card-3d:hover {
+    transform: translateY(-2px);
+  }
+}
+
+/* Reduced motion mode */
+.reduce-motion *,
+.reduce-motion *::before,
+.reduce-motion *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+  scroll-behavior: auto !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Flashcard 3D flip */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Print-friendly notes layout */
+@media print {
+  aside, header, nav, .no-print {
+    display: none !important;
+  }
+  main {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}

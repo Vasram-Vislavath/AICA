@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="aicaFavGrad" x1="6" y1="8" x2="58" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="52%" stop-color="#7C3AED" />
+      <stop offset="100%" stop-color="#0D9488" />
+    </linearGradient>
+    <linearGradient id="aicaFavGlow" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#2DD4BF" />
+    </linearGradient>
+  </defs>
+  <!-- Rounded badge backdrop for crisp tab contrast in light & dark browser chrome -->
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="#0B1120" />
+  <rect x="5" y="5" width="54" height="54" rx="15" stroke="url(#aicaFavGrad)" stroke-opacity="0.45" stroke-width="1.5" />
+  <!-- Open book base wings -->
+  <path
+    d="M14 45.5C14 42.5 16.5 40.5 20.5 40.5H28.5C30.4 40.5 32 41.8 32 43.8C32 41.8 33.6 40.5 35.5 40.5H43.5C47.5 40.5 50 42.5 50 45.5V47.5C50 48.3 49.3 49 48.5 49H35C33.4 49 32.3 49.9 32 51C31.7 49.9 30.6 49 29 49H15.5C14.7 49 14 48.3 14 47.5V45.5Z"
+    stroke="url(#aicaFavGlow)"
+    stroke-width="2.4"
+    stroke-linejoin="round"
+  />
+  <!-- Abstract letter A + neural circuit bridge -->
+  <path
+    d="M20.5 40.5L32 15L43.5 40.5"
+    stroke="url(#aicaFavGrad)"
+    stroke-width="4"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M25.5 31.5H38.5"
+    stroke="url(#aicaFavGlow)"
+    stroke-width="2.8"
+    stroke-linecap="round"
+  />
+  <!-- Neural nodes -->
+  <circle cx="32" cy="14.5" r="3.4" fill="#38BDF8" />
+  <circle cx="25.5" cy="31.5" r="2.4" fill="#A78BFA" />
+  <circle cx="38.5" cy="31.5" r="2.4" fill="#2DD4BF" />
+  <circle cx="32" cy="44" r="2" fill="#38BDF8" />
+</svg>

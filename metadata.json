@@ -1,0 +1,6 @@
+{
+  "name": "AICA — Artificial Intelligence Concept Academy",
+  "description": "AI-powered conceptual learning platform with Bomma AI companion, visual labs, practice arena, flashcards, coding lab, and competitive exam preparation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
